@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use EWRD in your research, please cite the original paper."
+title: "EWRD: Entropy-Weighted Low-Light Image Enhancement via Reverse Diffusion Model"
+type: software
+authors:
+  - family-names: Wu
+    given-names: Yuheng
+  - family-names: Wu
+    given-names: Guangyuan
+  - family-names: Liao
+    given-names: Ronghao
+repository-code: "https://github.com/semi-sweet-Mocha/EWRD"
+preferred-citation:
+  type: article
+  title: "EWRD: Entropy-Weighted Low-Light Image Enhancement via Reverse Diffusion Model"
+  authors:
+    - family-names: Wu
+      given-names: Yuheng
+    - family-names: Wu
+      given-names: Guangyuan
+    - family-names: Liao
+      given-names: Ronghao
+  journal: International Journal of Intelligent Systems
+  volume: "2024"
+  year: 2024
+  doi: 10.1155/2024/4650233

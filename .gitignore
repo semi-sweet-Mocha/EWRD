@@ -1,0 +1,8 @@
+# Local experiments and generated outputs
+/input/
+/results/
+*.asv
+*.m~
+*.mex*
+.DS_Store
+Thumbs.db
