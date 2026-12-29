@@ -50,8 +50,7 @@ The `results/` directory is created automatically for each run's outputs: an enh
 | [main.m](main.m) | Single-image and folder processing entry point |
 | [color_constancy_withLSTM.m](color_constancy_withLSTM.m) | Complete EWRD model: EWAGF, Retinex decomposition, and ReD-LSTM |
 | [mydiff_to_LSTM.m](mydiff_to_LSTM.m) | Nonlinear forward diffusion and LSTM training |
-| [guidedfilter.m](guidedfilter.m) | Local linear guided filtering |
-| [boxfilter.m](boxfilter.m) | Truncated-window sums using MATLAB's box filter |
+| [EWAGF.m](EWAGF.m) | Entropy weighting and guided filtering with integrated box-filter operations |
 
 This release candidate contains the complete enhancement model, not the separate ablation or spectral-reconstruction experiment pipelines. The reported benchmark tables below are the original published results, not new reproduction results. The updated source has been statically checked; end-to-end MATLAB execution of this candidate remains to be verified.
 
@@ -262,7 +261,7 @@ RMSE: root mean square error; GFC: goodness-of-fit coefficient; SAM: spectral an
 
 The complete MATLAB enhancement implementation is included for review. The source-code license will be finalized before public release. The article's CC BY 4.0 license applies to the published paper and attributed figures, not automatically to the implementation.
 
-The guided filtering method is credited to Kaiming He, Jian Sun, and Xiaoou Tang, [Guided Image Filtering (ECCV 2010)](https://people.csail.mit.edu/kaiming/eccv10/). The two helper functions in this candidate were reimplemented using the local linear equations and MATLAB's built-in box filter, rather than redistributing the academic-use-only reference code.
+The guided filtering method is credited to Kaiming He, Jian Sun, and Xiaoou Tang, [Guided Image Filtering (ECCV 2010)](https://people.csail.mit.edu/kaiming/eccv10/). The EWAGF module implements the local linear equations using MATLAB's built-in box filter, rather than redistributing the academic-use-only reference code.
 
 ## Citation
 

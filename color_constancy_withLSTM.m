@@ -26,35 +26,12 @@ function[R,L,N]=color_constancy_withLSTM(S,params)
     L_ch2=L_ch1;
     L_ch3=L_ch1;
 
-    S_ch1=S(:,:,1);
-    S_ch2=S(:,:,2);
-    S_ch3=S(:,:,3);
-
-    R=S;
     L=S;
 
-    contrast = std2(S);
-    brightness = mean(S(:));
-    detail = std2(gradient(S));
-    m_1 = contrast;
-    m_2 = brightness;
-    m_3 = detail;
-    e_1 = -m_1 * log(m_1) - (1 - m_1) * log(1 - m_1);
-    e_2 = -m_2 * log(m_2) - (1 - m_2) * log(1 - m_2);
-    e_3 = -m_3 * log(m_3) - (1 - m_3) * log(1 - m_3);
-    e_sum = e_1 + e_2 + e_3;
-    w_e_1 = (1 - e_1) / (3 - e_sum);
-    w_e_2 = (1 - e_2) / (3 - e_sum);
-    w_e_3 = (1 - e_3) / (3 - e_sum);
-    w_e = w_e_1*m_1+ w_e_2*m_2 + w_e_3*m_3;
-    f_S_ch1 = guidedfilter(S_ch1,S_ch1,16,1e-3);
-    f_S_ch2 = guidedfilter(S_ch2,S_ch2,16,1e-3);
-    f_S_ch3 = guidedfilter(S_ch3,S_ch3,16,1e-3);
-    f_S = cat(3,f_S_ch1,f_S_ch2,f_S_ch3);
-    S_ewagf = (R - f_S) * (1+w_e) + f_S;
+%% Entropy-weighted adaptive guided filtering
+    S_ewagf = EWAGF(S);
     R = S_ewagf;
-    % S_ewagf is the preprocessed scene (paper S with caron, Eq. 4).
-    clear f_S_ch1 f_S_ch2 f_S_ch3 f_S
+
 %% Sparse gradient operator
     % Image dimensions: H rows and W columns.
     [H,W,~]=size(S);
