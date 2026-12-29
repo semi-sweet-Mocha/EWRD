@@ -11,7 +11,7 @@ Project for the paper published in **International Journal of Intelligent System
 
 ## Overview
 
-EWRD is a hybrid model-driven and learning-based approach to low-light image enhancement. It addresses the loss of fine textures and local intensity variations during Retinex decomposition, combining adaptive filtering, physically inspired diffusion, and recurrent illumination refinement. The resulting illumination and reflectance estimates are used to improve visibility while retaining image structures.
+EWRD is an unsupervised self-learning framework for low-light image enhancement based on entropy weighting and reverse diffusion. It addresses the loss of fine textures and local intensity variations during Retinex decomposition, combining adaptive filtering, physically inspired diffusion, and recurrent illumination refinement. The resulting illumination and reflectance estimates are used to improve visibility while retaining image structures.
 
 ![Overall EWRD framework](assets/framework.jpg)
 
