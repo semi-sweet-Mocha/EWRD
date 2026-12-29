@@ -1,6 +1,9 @@
 # EWRD: Entropy-Weighted Low-Light Image Enhancement via Reverse Diffusion Model
 
 [![DOI](https://img.shields.io/badge/DOI-10.1155%2F2024%2F4650233-blue)](https://doi.org/10.1155/2024/4650233)
+[![MATLAB](https://img.shields.io/badge/MATLAB-R2022b-orange)](#requirements)
+[![Code](https://img.shields.io/badge/Code-Available-brightgreen)](#quick-start)
+[![Paper license](https://img.shields.io/badge/Paper%20license-CC%20BY%204.0-lightgrey)](https://creativecommons.org/licenses/by/4.0/)
 
 Project for the paper published in **International Journal of Intelligent Systems (2024)**.
 
@@ -52,7 +55,7 @@ The `results/` directory is created automatically for each run's outputs: an enh
 | [mydiff_to_LSTM.m](mydiff_to_LSTM.m) | Nonlinear forward diffusion and LSTM training |
 | [EWAGF.m](EWAGF.m) | Entropy weighting and guided filtering with integrated box-filter operations |
 
-This release candidate contains the complete enhancement model, not the separate ablation or spectral-reconstruction experiment pipelines. The reported benchmark tables below are the original published results, not new reproduction results. The updated source has been statically checked; end-to-end MATLAB execution of this candidate remains to be verified.
+This repository contains the complete enhancement model, not the separate ablation or spectral-reconstruction experiment pipelines. The reported benchmark tables below are the original published results, not new reproduction results. The updated source has been statically checked; end-to-end MATLAB execution of this version remains to be verified.
 
 ## Method
 
@@ -259,7 +262,7 @@ RMSE: root mean square error; GFC: goodness-of-fit coefficient; SAM: spectral an
 
 ## Source code and licensing
 
-The complete MATLAB enhancement implementation is included for review. The source-code license will be finalized before public release. The article's CC BY 4.0 license applies to the published paper and attributed figures, not automatically to the implementation.
+The complete MATLAB enhancement implementation is publicly available. A source-code license has not yet been selected. The article's CC BY 4.0 license applies to the published paper and attributed figures, not automatically to the implementation.
 
 The guided filtering method is credited to Kaiming He, Jian Sun, and Xiaoou Tang, [Guided Image Filtering (ECCV 2010)](https://people.csail.mit.edu/kaiming/eccv10/). The EWAGF module implements the local linear equations using MATLAB's built-in box filter, rather than redistributing the academic-use-only reference code.
 
