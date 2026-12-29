@@ -3,6 +3,7 @@
 [![DOI](https://img.shields.io/badge/DOI-10.1155%2F2024%2F4650233-blue)](https://doi.org/10.1155/2024/4650233)
 [![MATLAB](https://img.shields.io/badge/MATLAB-R2022b-orange)](#requirements)
 [![Code](https://img.shields.io/badge/Code-Available-brightgreen)](#quick-start)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Project for the paper published in **International Journal of Intelligent Systems (2024)**.
 
@@ -261,7 +262,7 @@ RMSE: root mean square error; GFC: goodness-of-fit coefficient; SAM: spectral an
 
 ## Source code and licensing
 
-The complete MATLAB enhancement implementation is publicly available. A source-code license has not yet been selected. The article's CC BY 4.0 license applies to the published paper and attributed figures, not automatically to the implementation.
+The MATLAB source code is licensed under the [MIT License](LICENSE). The MIT license covers the EWRD software and its original software documentation; it does not cover the published article, reproduced figures, datasets, or third-party material. The article and attributed figures remain subject to their original CC BY 4.0 licensing and any applicable third-party rights. If you use EWRD in research, please cite the original paper.
 
 ## Citation
 
@@ -284,4 +285,4 @@ Yuheng Wu, Guangyuan Wu, and Ronghao Liao. "EWRD: Entropy-Weighted Low-Light Ima
 
 ## Figure attribution
 
-All figures in this project are reproduced from Wu, Wu, and Liao (2024), [DOI: 10.1155/2024/4650233](https://doi.org/10.1155/2024/4650233), © 2024 Yuheng Wu et al. The article is distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Figures have been cropped from the published pages and optimized for web display without changing the reported results. Original dataset imagery and any third-party material remain subject to their respective rights and terms. This attribution does not license the source code or the datasets.
+All figures in this project are reproduced from Wu, Wu, and Liao (2024), [DOI: 10.1155/2024/4650233](https://doi.org/10.1155/2024/4650233), © 2024 Yuheng Wu et al. The article is distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Figures have been cropped from the published pages and optimized for web display without changing the reported results. Original dataset imagery and any third-party material remain subject to their respective rights and terms. The MIT License for the source code does not alter this figure attribution or the rights associated with the datasets.
