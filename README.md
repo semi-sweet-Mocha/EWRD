@@ -25,7 +25,7 @@ EWRD is a hybrid model-driven and learning-based approach to low-light image enh
 
 ### Requirements
 
-- MATLAB R2022b (the version used in the paper)
+- MATLAB R2022b
 - Image Processing Toolbox
 - Deep Learning Toolbox
 
