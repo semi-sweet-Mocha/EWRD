@@ -263,8 +263,6 @@ RMSE: root mean square error; GFC: goodness-of-fit coefficient; SAM: spectral an
 
 The complete MATLAB enhancement implementation is publicly available. A source-code license has not yet been selected. The article's CC BY 4.0 license applies to the published paper and attributed figures, not automatically to the implementation.
 
-The guided filtering method is credited to Kaiming He, Jian Sun, and Xiaoou Tang, [Guided Image Filtering (ECCV 2010)](https://people.csail.mit.edu/kaiming/eccv10/). The EWAGF module implements the local linear equations using MATLAB's built-in box filter, rather than redistributing the academic-use-only reference code.
-
 ## Citation
 
 If you find this work useful, please cite the original paper:
