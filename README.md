@@ -3,7 +3,6 @@
 [![DOI](https://img.shields.io/badge/DOI-10.1155%2F2024%2F4650233-blue)](https://doi.org/10.1155/2024/4650233)
 [![MATLAB](https://img.shields.io/badge/MATLAB-R2022b-orange)](#requirements)
 [![Code](https://img.shields.io/badge/Code-Available-brightgreen)](#quick-start)
-[![Paper license](https://img.shields.io/badge/Paper%20license-CC%20BY%204.0-lightgrey)](https://creativecommons.org/licenses/by/4.0/)
 
 Project for the paper published in **International Journal of Intelligent Systems (2024)**.
 
